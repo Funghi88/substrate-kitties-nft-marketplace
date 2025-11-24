@@ -23,3 +23,6 @@ Thumbs.db
 
 # Test artifacts
 *.log
+
+# Setup files (local only)
+SETUP_GITHUB.md
